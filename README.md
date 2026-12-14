@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/ddsopian018-hue/u-jackxyz72-the-honest-excuse-edcdb268/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excdb268/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
 [![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/ddsopian018-hue/u-jackxyz72-the-honest-excuse-edcdb268/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
 
-A small Node program that writes one line to `entry.txt`: the excuse you give your boss for missing a deadline, honest enough that it might actually work. The line confesses the most recognisable working-week sin of all — doing the whole job in your head until it feels finished, then opening the file to find your imagination never saved a word — and lands it with a concrete fix and a time.
+A small Node program that writes one line to `entry.txt`: the excuse you give your boss for missing a deadline, honest enough that it might actually work. The line confesses a small, specific avoidance — three days spent perfecting slide one precisely so as not to admit that slides two to twelve were empty — and ends on the admission itself, with no promise tacked on.
 
 ## Run it
 
